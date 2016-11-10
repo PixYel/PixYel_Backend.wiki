@@ -1,4 +1,4 @@
-## Test for the compression
+## Test for the GZIP compression
 String to be compressed: „DHBW“
 
 -> Expected Result: „H4sIAAAAAAAAAHPxcAoHAN4l+3wEAAAA“
