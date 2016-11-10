@@ -2,10 +2,10 @@
 
 ### B: PixYel?
 
-### A: PixYel!
+## A: PixYel!
 
 ### B: Nein!
 
-### A: Doch!
+## A: Doch!
 
-### B: Ohh
+# B: Ohh
