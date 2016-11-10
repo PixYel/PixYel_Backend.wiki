@@ -6,13 +6,13 @@ String to be compressed: „DHBW“
 ## Cross-Language standards:
 
 ### Base64:
-NO_WRAP  (no “\n”, “\r”)
+* NO_WRAP  (no “\n”, “\r”)
 
 ### String <-> Byte:
-UTF-8
+* UTF-8
 
 ### Non-UFT8-Byte <-> String:
-Base64
+* Base64
 
 ### Encryption:
 * RSA
