@@ -156,6 +156,7 @@ Tells the server, that the client is going to disconnect from the server
 ## alive
 Answers the servers question, whether the client is still alive and online or offline, like a server side echo
 
+A reply of isAlive
 ```xml
 <request>
   <alive/>
