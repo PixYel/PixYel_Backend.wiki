@@ -2,16 +2,16 @@
 2.	Get the StoreID (Play Store, Windows Store, App Store) as String (Serves as ID)
 3.	Establish Socket Connection with sharknoon.de:7331
 4.	Make a String using this format:
-<request>
-    <login>
-        <storeid>
-            [store id]
-        <storeid>
-        <publickey>
-            [clients public key]
-        </publickey>
-    </login>
-</request>
+`<request>`
+    `<login>`
+        `<storeid>`
+            `[store id]`
+        `<storeid>`
+        `<publickey>`
+            `[clients public key]`
+        `</publickey>`
+    `</login>`
+`</request>`
 compress it with the gzip algorithm
 and encrypt it with this Server Public Key
 MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmG8OfhJrkN9/rXLh7auyUPcq7UxmYModYswChY8hIMgZO4m+cxOWopxOptUAYedjA4ZAKGp/P1g6n6YaXvtPQqIbi7G5oCT4vbh0zYFgI3wNCJlKtUX1gb6uCQW3rPinANcPtlZoIyegAsn/OW0FMZtc1x8PN0H1MQTlcCctXdJdotuljeYriO1lkRfb3GsotLIYjciMqIMKGQRQ2Rhj81bnxP9FybdNuVIjlS6Rfx9fzaZ2BKIdm7O7/Dzn9TcSZEOZdOSS7CHMMKr14O26g+bR2HiGWx8AbOH2zP3DMpR9/Y8GUrjO6QPqA+GorICGYWxIlrcm4iYx8740FsDaQQIDAQAB
