@@ -1,0 +1,167 @@
+## setItemList
+Sets the current list of items (e.g. pictures) with their ids, votes and
+
+A reply of getItemList
+```xml
+<reply>
+  <setItemList>
+      <item>
+         <id>123</id>
+         <upvotes>3</upvotes>
+         <downvotes>2</downvotes>
+         <rank>142</rank>
+         <date>13:43,1.2.16</date>
+      </item>
+      ….
+  </setItemList>
+</ reply>
+```
+
+## setItem
+Sets a specific item (e.g. a picture)
+
+A reply of getItem
+```xml
+<reply>
+  <setItem>
+      <id>123</id>
+      <upvotes>3</upvotes>
+      <downvotes>2</downvotes>
+      <rank>142</rank>
+      <date>13:43,1.2.16</date>
+      <data>1234356…</data>
+  </setItem>
+</reply>
+```
+
+## setItemStatus
+Sets the stats (attributes) of a item (e.g. a picture)
+
+A reply of getItemStats
+```xml
+<reply>
+  <setItemStats>
+      <id>123</id>
+      <upvotes>3</upvotes>
+      <downvotes>2</downvotes>
+      <rank>142</rank>
+      <date>13:43,1.2.16</date>
+   </setItemStats>
+</reply>
+```
+
+## loginSuccessful
+Shows the client if the login was successful or nor
+
+A reply of login
+```xml
+<reply>
+   <loginSuccessful>
+      false
+   </loginSuccessful>
+</reply>
+```
+
+## echo
+Gives an answer of the echo with the time of the arrival
+
+A reply of echo
+```xml
+<reply>
+   <echo>
+      [Timestamp]
+   </echo>
+</reply>
+```
+
+## voteSuccessful
+Gives an answer if the voting was successful on the item id
+
+A reply of vote
+```xml
+<reply>
+  <voteSuccessful>
+      <id>123</id>
+      <success>false</success>
+  </voteSuccessful>
+</reply>
+```
+
+## uploadSuccessful
+Gives an answer if the upload of the item id was successful
+
+A reply of upload
+```xml
+<reply>
+  <uploadSuccessful>
+      <id>123</id>
+      <success>true</success>
+  </uploadSuccessful>
+</reply>
+```
+
+## flagCommentSuccessful
+Gives an answer if the flag of the comment was successful or not
+
+A reply of flagComment
+```xml
+<reply>
+  <flagCommentSuccessful>
+      <id>123</id>
+      <success>false</success>
+  </flagCommentSuccessful>
+</reply>
+```
+
+## flagItemSuccessful
+Gives an answer if the flag of an item was successful or not
+
+A reply of flagItem
+```xml
+<reply>
+  <flagItemSuccessful>
+      <id>123</id>
+      <success>false</success>
+  </flagItemSuccessful>
+</reply>
+```
+
+## setComments
+Returns the comments for an item
+
+A reply of getComments
+```xml
+<reply>
+  <setComments>
+      <item>
+         <id>123</id>
+         <date>13:43,1.2.16</date>
+         <content>Hallo</content>
+      </item>
+      …..
+  </setComments>
+</reply>
+```
+
+## addCommentSuccessful
+Gives an answer if the new comment for the item was successfully created or not
+
+A reply of addComment
+```xml
+<reply>
+  <addCommentSuccessful>
+      <id>123</id>
+      <success>false</success>
+  </addCommentSuccessful>
+</reply>
+```
+
+## isAlive
+Asks the  client, whether he's still alive and online or offline, like a server side echo
+
+The client replies (hopefully) with alive
+```xml
+<request>
+  <isAlive/>
+</request>
+```
