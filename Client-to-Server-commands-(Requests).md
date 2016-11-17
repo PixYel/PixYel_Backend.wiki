@@ -1,5 +1,5 @@
 ## getItemList
-Requests the current list of items (e.g. pictures)
+Requests the current list of items (e.g. pictures) which contains 100 item metadatas
 
 The server replies with setItemList
 
