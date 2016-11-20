@@ -49,7 +49,7 @@ The server replies with loginSuccessful
 ```xml
 <request>
   <login>
-      <storeID>123</StoreID>
+      <storeId>123</storeId>
       <publicKey>123</publicKey>
   </login>
 </request>
