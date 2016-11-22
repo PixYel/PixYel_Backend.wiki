@@ -1,6 +1,6 @@
 ## setItemList
 Sets the current list of items (e.g. pictures) with their ids, votes and
-
+votedByUser contains the information how the user has already voted the picture (-1=downvote;0=novote;1=upvote)
 A reply of getItemList
 ```xml
 <reply>
@@ -9,6 +9,7 @@ A reply of getItemList
          <id>123</id>
          <upvotes>3</upvotes>
          <downvotes>2</downvotes>
+         <votedByUser>0</votedByUser>
          <rank>142</rank>
          <date>13:43,1.2.16</date>
       </item>
