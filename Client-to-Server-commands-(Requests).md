@@ -68,9 +68,11 @@ The server replies with echoSuccessful
 ## vote
 Requests an Up/Downvote of an item with the id (id)
 
-upvote = false -> downvote
+upvote = -1 -> downvote
 
-upvote = true -> upvote
+upvote = 1 -> upvote
+
+upvote = 0 -> remoove vote
 
 The server replies with voteSuccessful
 ```xml
