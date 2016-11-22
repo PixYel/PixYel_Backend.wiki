@@ -1,5 +1,6 @@
 ## setItemList
 Sets the current list of items (e.g. pictures) with their ids, (up/down)votes, rank, date and votedByUser
+
 votedByUser contains the information how the user has already voted the picture
 
 -1 -> downvote by the current user
@@ -27,6 +28,7 @@ A reply of getItemList
 
 ## setItem
 Sets a specific item (e.g. a picture)
+
 votedByUser contains the information how the user has already voted the picture
 
 -1 -> downvote by the current user
@@ -52,6 +54,7 @@ A reply of getItem
 
 ## setItemStats
 Sets the stats (attributes) of a item (e.g. a picture)
+
 votedByUser contains the information how the user has already voted the picture
 
 -1 -> downvote by the current user
