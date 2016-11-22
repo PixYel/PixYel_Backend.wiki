@@ -1,7 +1,8 @@
 ## setItemList
 Sets the current list of items (e.g. pictures) with their ids, votes and
+A reply of getItemList\n
+
 votedByUser contains the information how the user has already voted the picture (-1=downvote;0=novote;1=upvote)
-A reply of getItemList
 ```xml
 <reply>
   <setItemList>
