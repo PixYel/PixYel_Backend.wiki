@@ -16,7 +16,7 @@ votedByUser contains the information how the user has already voted the picture 
       </item>
       ….
   </setItemList>
-</ reply>
+</reply>
 ```
 
 ## setItem
@@ -29,6 +29,7 @@ A reply of getItem
       <id>123</id>
       <upvotes>3</upvotes>
       <downvotes>2</downvotes>
+      <votedByUser>0</votedByUser>
       <rank>142</rank>
       <date>13:43,1.2.16</date>
       <data>1234356…</data>
@@ -36,7 +37,7 @@ A reply of getItem
 </reply>
 ```
 
-## setItemStatus
+## setItemStats
 Sets the stats (attributes) of a item (e.g. a picture)
 
 A reply of getItemStats
@@ -46,6 +47,7 @@ A reply of getItemStats
       <id>123</id>
       <upvotes>3</upvotes>
       <downvotes>2</downvotes>
+      <votedByUser>0</votedByUser>
       <rank>142</rank>
       <date>13:43,1.2.16</date>
    </setItemStats>
