@@ -1,8 +1,14 @@
 ## setItemList
-Sets the current list of items (e.g. pictures) with their ids, votes and
-A reply of getItemList\n
+Sets the current list of items (e.g. pictures) with their ids, (up/down)votes, rank, date and votedByUser
+votedByUser contains the information how the user has already voted the picture
 
-votedByUser contains the information how the user has already voted the picture (-1=downvote;0=novote;1=upvote)
+-1 -> downvote by the current user
+
+0  -> no vote of the current user
+
+1  -> upvote of the current user
+
+A reply of getItemList
 ```xml
 <reply>
   <setItemList>
@@ -21,6 +27,13 @@ votedByUser contains the information how the user has already voted the picture 
 
 ## setItem
 Sets a specific item (e.g. a picture)
+votedByUser contains the information how the user has already voted the picture
+
+-1 -> downvote by the current user
+
+0  -> no vote of the current user
+
+1  -> upvote of the current user
 
 A reply of getItem
 ```xml
@@ -39,6 +52,13 @@ A reply of getItem
 
 ## setItemStats
 Sets the stats (attributes) of a item (e.g. a picture)
+votedByUser contains the information how the user has already voted the picture
+
+-1 -> downvote by the current user
+
+0  -> no vote of the current user
+
+1  -> upvote of the current user
 
 A reply of getItemStats
 ```xml
