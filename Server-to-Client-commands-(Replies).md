@@ -161,7 +161,7 @@ Asks the  client, whether he's still alive and online or offline, like a server 
 
 The client replies (hopefully) with alive
 ```xml
-<request>
+<reply>
   <isAlive/>
-</request>
+</reply>
 ```
