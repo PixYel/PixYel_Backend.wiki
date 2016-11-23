@@ -96,7 +96,7 @@ A reply of echo
 ```xml
 <reply>
    <echo>
-      [Timestamp]
+      dd.MM.yyyy HH:mm:ss
    </echo>
 </reply>
 ```
