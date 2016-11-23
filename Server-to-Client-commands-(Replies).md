@@ -19,7 +19,7 @@ A reply of getItemList
          <downvotes>2</downvotes>
          <votedByUser>0</votedByUser>
          <rank>142</rank>
-         <date>13:43,1.2.16</date>
+         <date>dd.MM.yyyy HH:mm:ss</date>
       </item>
       ….
   </setItemList>
@@ -46,7 +46,7 @@ A reply of getItem
       <downvotes>2</downvotes>
       <votedByUser>0</votedByUser>
       <rank>142</rank>
-      <date>13:43,1.2.16</date>
+      <date>dd.MM.yyyy HH:mm:ss</date>
       <data>1234356…</data>
   </setItem>
 </reply>
@@ -72,7 +72,7 @@ A reply of getItemStats
       <downvotes>2</downvotes>
       <votedByUser>0</votedByUser>
       <rank>142</rank>
-      <date>13:43,1.2.16</date>
+      <date>dd.MM.yyyy HH:mm:ss</date>
    </setItemStats>
 </reply>
 ```
@@ -162,7 +162,7 @@ A reply of getComments
   <setComments>
       <comment>
          <id>123</id>
-         <date>13:43,1.2.16</date>
+         <date>dd.MM.yyyy HH:mm:ss</date>
          <content>Hallo</content>
       </comment>
       …..
