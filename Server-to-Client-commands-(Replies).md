@@ -160,11 +160,11 @@ A reply of getComments
 ```xml
 <reply>
   <setComments>
-      <item>
+      <comment>
          <id>123</id>
          <date>13:43,1.2.16</date>
          <content>Hallo</content>
-      </item>
+      </comment>
       …..
   </setComments>
 </reply>
