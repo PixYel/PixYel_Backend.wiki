@@ -192,3 +192,18 @@ The client replies (hopefully) with alive
   <isAlive/>
 </reply>
 ```
+
+## Error
+Is sent by the server to the client, in case any error accures and the server can't reply like intended
+
+A reply of any error
+```xml
+<reply>
+  <error>
+    <errorMessage>
+      Good explanation of the error
+    </errorMessage>
+    <isErrorFatal>true</isErrorFatal>
+  </error>
+</reply>
+```
