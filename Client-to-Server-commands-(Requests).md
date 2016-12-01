@@ -79,7 +79,7 @@ The server replies with voteSuccessful
 <request>
   <vote>
       <id>123</id>
-      <upvote>false</upvote>
+      <upvote>1</upvote>
   </vote>
 </request>
 ```
@@ -152,15 +152,5 @@ Tells the server, that the client is going to disconnect from the server
 ```xml
 <request>
   <disconnect/>
-</request>
-```
-
-## alive
-Answers the servers question, whether the client is still alive and online or offline, like a server side echo
-
-A reply of isAlive
-```xml
-<request>
-  <alive/>
 </request>
 ```
