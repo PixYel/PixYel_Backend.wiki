@@ -183,16 +183,6 @@ A reply of addComment
 </reply>
 ```
 
-## isAlive
-Asks the  client, whether he's still alive and online or offline, like a server side echo
-
-The client replies (hopefully) with alive
-```xml
-<reply>
-  <isAlive/>
-</reply>
-```
-
 ## Error
 Is sent by the server to the client, in case any error accures and the server can't reply like intended
 
