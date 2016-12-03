@@ -141,7 +141,7 @@ Adds a comment to the specified picture
 <request>
   <addComment>
       <id>123</id>
-      <content>blargh<content>
+      <content>blargh</content>
   </addComment>
 </request>
 ```
