@@ -132,7 +132,6 @@ The server replies with setComments
       <id>123</id>
   </getComments>
 </request>
-
 ```
 
 ## addComment
@@ -144,6 +143,7 @@ Adds a comment to the specified picture
       <id>123</id>
       <content>blargh<content>
   </addComment>
+</request>
 ```
 
 ## disconnect
