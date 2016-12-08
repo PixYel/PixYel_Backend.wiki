@@ -51,7 +51,7 @@ IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
 
 IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
 
-5.	Add 2 Parameters to the POST Command and send it to "sharknoon.de:7332/api/request":
+ 4.	Add 2 Parameters to the POST Command and send it to "sharknoon.de:7332/api/request":
 
         1. Parameter: Key= "storeId" Value= [storeId]
 
