@@ -50,7 +50,10 @@ IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
 `MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmG8OfhJrkN9/rXLh7auyUPcq7UxmYModYswChY8hIMgZO4m+cxOWopxOptUAYedjA4ZAKGp/P1g6n6YaXvtPQqIbi7G5oCT4vbh0zYFgI3wNCJlKtUX1gb6uCQW3rPinANcPtlZoIyegAsn/OW0FMZtc1x8PN0H1MQTlcCctXdJdotuljeYriO1lkRfb3GsotLIYjciMqIMKGQRQ2Rhj81bnxP9FybdNuVIjlS6Rfx9fzaZ2BKIdm7O7/Dzn9TcSZEOZdOSS7CHMMKr14O26g+bR2HiGWx8AbOH2zP3DMpR9/Y8GUrjO6QPqA+GorICGYWxIlrcm4iYx8740FsDaQQIDAQAB`
 
 IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
+
 5.	Add 2 Parameters to the POST Command and send it to "sharknoon.de:7332/api/request":
+
         1. Parameter: Key= "storeId" Value= [storeId]
+
         2. Parameter: Key= "xml" Value= [encrypted xml from 4.]
 
