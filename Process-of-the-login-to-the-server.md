@@ -35,7 +35,7 @@ IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
  3.	Create the String to be send via HTTP POST
 * Make a String using this format:
 
-<request>
+<request storeId="MaxMustermannOver9000">
 
     <login>
         <storeid>
@@ -51,9 +51,7 @@ IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
 
 IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
 
-  4.	Add 2 Parameters to the POST Command and send it to "sharknoon.de:7332/api/request":
+NOTICE: I know that the storeId is redundant, this is because the socket connection doesn't need to send every time the storeId. To keep it backwards compatible, this was necessary.
 
-        1. Parameter: Key= "storeId" Value= [storeId]
-
-        2. Parameter: Key= "xml" Value= [encrypted xml from 4.]
+  4.	Put the String you've just created in Step 3 in the Body of the POST Command and send it to "sharknoon.de:7332/api/request":
 
