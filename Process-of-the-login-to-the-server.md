@@ -33,7 +33,8 @@
  2.	Get the StoreID (Play Store, Windows Store, App Store) as String (Serves as ID)
 
  3.	Create the String to be send via HTTP POST
-* Make a String using this format:```xml
+* Make a String using this format:
+```xml
 <request storeId="MaxMustermannOver9000">
     <login>
         <storeid>
