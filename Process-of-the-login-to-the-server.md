@@ -8,7 +8,6 @@
 
  4.	Create the String to be send over the socket
 * Make a String using this format:
-
 ```xml
 <request>
     <login>
@@ -22,8 +21,7 @@
 </request>
 ```
 
-* Encrypt it with this Server Public Key
-`MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmG8OfhJrkN9/rXLh7auyUPcq7UxmYModYswChY8hIMgZO4m+cxOWopxOptUAYedjA4ZAKGp/P1g6n6YaXvtPQqIbi7G5oCT4vbh0zYFgI3wNCJlKtUX1gb6uCQW3rPinANcPtlZoIyegAsn/OW0FMZtc1x8PN0H1MQTlcCctXdJdotuljeYriO1lkRfb3GsotLIYjciMqIMKGQRQ2Rhj81bnxP9FybdNuVIjlS6Rfx9fzaZ2BKIdm7O7/Dzn9TcSZEOZdOSS7CHMMKr14O26g+bR2HiGWx8AbOH2zP3DMpR9/Y8GUrjO6QPqA+GorICGYWxIlrcm4iYx8740FsDaQQIDAQAB`
+* Encrypt it with this Server Public Key`MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmG8OfhJrkN9/rXLh7auyUPcq7UxmYModYswChY8hIMgZO4m+cxOWopxOptUAYedjA4ZAKGp/P1g6n6YaXvtPQqIbi7G5oCT4vbh0zYFgI3wNCJlKtUX1gb6uCQW3rPinANcPtlZoIyegAsn/OW0FMZtc1x8PN0H1MQTlcCctXdJdotuljeYriO1lkRfb3GsotLIYjciMqIMKGQRQ2Rhj81bnxP9FybdNuVIjlS6Rfx9fzaZ2BKIdm7O7/Dzn9TcSZEOZdOSS7CHMMKr14O26g+bR2HiGWx8AbOH2zP3DMpR9/Y8GUrjO6QPqA+GorICGYWxIlrcm4iYx8740FsDaQQIDAQAB`
 
 * IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
 5.	Writes the String on to the socket (with a new line at the end, like in Java println())
@@ -35,9 +33,7 @@
  2.	Get the StoreID (Play Store, Windows Store, App Store) as String (Serves as ID)
 
  3.	Create the String to be send via HTTP POST
-* Make a String using this format:
-
-```xml
+* Make a String using this format:```xml
 <request storeId="MaxMustermannOver9000">
     <login>
         <storeid>
