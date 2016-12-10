@@ -9,8 +9,8 @@
  4.	Create the String to be send over the socket
 * Make a String using this format:
 
+```xml
 <request>
-
     <login>
         <storeid>
             [store id]
@@ -20,6 +20,8 @@
         </publickey>
     </login>
 </request>
+```
+
 * Encrypt it with this Server Public Key
 `MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmG8OfhJrkN9/rXLh7auyUPcq7UxmYModYswChY8hIMgZO4m+cxOWopxOptUAYedjA4ZAKGp/P1g6n6YaXvtPQqIbi7G5oCT4vbh0zYFgI3wNCJlKtUX1gb6uCQW3rPinANcPtlZoIyegAsn/OW0FMZtc1x8PN0H1MQTlcCctXdJdotuljeYriO1lkRfb3GsotLIYjciMqIMKGQRQ2Rhj81bnxP9FybdNuVIjlS6Rfx9fzaZ2BKIdm7O7/Dzn9TcSZEOZdOSS7CHMMKr14O26g+bR2HiGWx8AbOH2zP3DMpR9/Y8GUrjO6QPqA+GorICGYWxIlrcm4iYx8740FsDaQQIDAQAB`
 
@@ -35,8 +37,8 @@ IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
  3.	Create the String to be send via HTTP POST
 * Make a String using this format:
 
+```xml
 <request storeId="MaxMustermannOver9000">
-
     <login>
         <storeid>
             [store id]
@@ -46,6 +48,8 @@ IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
         </publickey>
     </login>
 </request>
+```
+
 * Encrypt it with this Server Public Key
 `MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmG8OfhJrkN9/rXLh7auyUPcq7UxmYModYswChY8hIMgZO4m+cxOWopxOptUAYedjA4ZAKGp/P1g6n6YaXvtPQqIbi7G5oCT4vbh0zYFgI3wNCJlKtUX1gb6uCQW3rPinANcPtlZoIyegAsn/OW0FMZtc1x8PN0H1MQTlcCctXdJdotuljeYriO1lkRfb3GsotLIYjciMqIMKGQRQ2Rhj81bnxP9FybdNuVIjlS6Rfx9fzaZ2BKIdm7O7/Dzn9TcSZEOZdOSS7CHMMKr14O26g+bR2HiGWx8AbOH2zP3DMpR9/Y8GUrjO6QPqA+GorICGYWxIlrcm4iYx8740FsDaQQIDAQAB`
 
@@ -53,5 +57,5 @@ IMPORTANT: THIS IS IN BASE64 ENCODED! (Base64 makes bytes to a String)
 
 NOTICE: I know that the storeId is redundant, this is because the socket connection doesn't need to send every time the storeId. To keep it backwards compatible, this was necessary.
 
-  4.	Put the String you've just created in Step 3 in the Body of the POST Command and send it to "sharknoon.de:7332/api/request":
+  4. Put the String you've just created in Step 3 in the Body of the POST Command and send it to "sharknoon.de:7332/api/request":
 
