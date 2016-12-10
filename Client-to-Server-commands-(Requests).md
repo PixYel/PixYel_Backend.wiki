@@ -4,7 +4,7 @@ Requests the current list of items (e.g. pictures) which contains 100 item metad
 The server replies with setItemList
 
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <getItemList>
       <location>
           <long>
@@ -23,7 +23,7 @@ Requests a specific item (e.g. a picture)
 
 The server replies with setItem
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <getItem>
       <id>123</id>
   </getItem>
@@ -35,7 +35,7 @@ Requests the stats (attributes) of a item (e.g. a picture)
 
 The server replies with setItemStats
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <getItemStats>
       <id>123</id>
    </getItemStats>
@@ -47,7 +47,7 @@ Logs the client into the server so that the server can answer with encrypted com
 
 The server replies with loginSuccessful
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <login>
       <storeId>123</storeId>
       <publicKey>123</publicKey>
@@ -60,7 +60,7 @@ Requests an echo signal from the server
 
 The server replies with echoSuccessful
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
    <echo/>
 </request>
 ```
@@ -76,7 +76,7 @@ upvote = 0 -> remoove vote
 
 The server replies with voteSuccessful
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <vote>
       <id>123</id>
       <upvote>1</upvote>
@@ -89,7 +89,7 @@ Loads a new picture to the server with the coordinates
 
 Server replies with uploadSuccessful
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <upload>
       <data>123</data>
       <long>123</long>
@@ -103,7 +103,7 @@ Flags an Comment (report)
 
 Server replies with flagSuccessful
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <flagComment>
       <id>123</id>
   </flagComment>
@@ -115,7 +115,7 @@ Flags an item (e.g. report a picture)
 
 Server replies with flagSuccessful
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <flagItem>
       <id>123</id>
   </flagItem>
@@ -127,7 +127,7 @@ Requests the comments of a item
 
 The server replies with setComments
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <getComments>
       <id>123</id>
   </getComments>
@@ -138,7 +138,7 @@ The server replies with setComments
 Adds a comment to the specified picture
 
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <addComment>
       <id>123</id>
       <content>blargh</content>
@@ -150,7 +150,7 @@ Adds a comment to the specified picture
 Tells the server, that the client is going to disconnect from the server
 
 ```xml
-<request>
+<request storeId="MaxMustermannOver9000">
   <disconnect/>
 </request>
 ```
