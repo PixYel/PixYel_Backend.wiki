@@ -54,5 +54,6 @@
 
 * NOTICE: I know that the storeId is redundant, this is because the socket connection doesn't need to send every time the storeId. To keep it backwards compatible, this was necessary.
 
-  4. Put the String you've just created in Step 3 in the Body of the POST Command and send it to "sharknoon.de:7332/api/request":
+
+FOURTH (GITHUB formatting 👎). Put the String you've just created in Step 3 in the Body of the POST Command and send it to "sharknoon.de:7332/api/request":
 
