@@ -11,12 +11,12 @@
 ```xml
 <request>
     <login>
-        <storeid>
+        <storeId>
             [store id]
-        </storeid>
-        <publickey>
+        </storeId>
+        <publicKey>
             [clients public key]
-        </publickey>
+        </publicKey>
     </login>
 </request>
 ```
@@ -37,12 +37,12 @@
 ```xml
 <request storeId="MaxMustermannOver9000">
     <login>
-        <storeid>
+        <storeId>
             [store id]
-        </storeid>
-        <publickey>
+        </storeId>
+        <publicKey>
             [clients public key]
-        </publickey>
+        </publicKey>
     </login>
 </request>
 ```
