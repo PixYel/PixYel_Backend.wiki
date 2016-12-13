@@ -25,7 +25,7 @@ The server replies with setItemList
 
 ```xml
 <request storeId="MaxMustermannOver9000">
-  </getItemList/>
+  <getItemList/>
 </request>
 ```
 
