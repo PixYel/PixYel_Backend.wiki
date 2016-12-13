@@ -1,5 +1,5 @@
 ## getItemList
-Requests the current list of items (e.g. pictures) which contains 100 item metadatas
+Requests the current list of items (e.g. pictures) which contains 10 item metadatas
 
 The server replies with setItemList
 
@@ -15,6 +15,17 @@ The server replies with setItemList
           </lat>
       </location>
   </getItemList>
+</request>
+```
+
+## getItemListByDate
+Requests the current list of items (e.g. pictures) which contains 10 item metadatas
+
+The server replies with setItemList
+
+```xml
+<request storeId="MaxMustermannOver9000">
+  </getItemList/>
 </request>
 ```
 
