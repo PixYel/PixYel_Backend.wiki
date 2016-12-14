@@ -29,6 +29,17 @@ The server replies with setItemList
 </request>
 ```
 
+## getItemListUploadedByMe
+Requests the current list of items (e.g. pictures) which contains 10 item metadatas
+
+The server replies with setItemList
+
+```xml
+<request storeId="MaxMustermannOver9000">
+  <getItemListUploadedByMe/>
+</request>
+```
+
 ## getItemListLikedByMe
 Requests the current list of items (e.g. pictures) which contains 10 item metadatas
 
