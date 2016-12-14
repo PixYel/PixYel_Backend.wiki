@@ -197,3 +197,13 @@ A reply of any error
   </error>
 </reply>
 ```
+
+
+## disconnect
+Tells the client, that the Client has been disconnected
+
+```xml
+<reply">
+  <disconnected/>
+</reply>
+```
