@@ -203,7 +203,7 @@ A reply of any error
 Tells the client, that the Client has been disconnected
 
 ```xml
-<reply">
+<reply>
   <disconnected/>
 </reply>
 ```
