@@ -199,7 +199,7 @@ A reply of any error
 ```
 
 
-## disconnect
+## disconnected
 Tells the client, that the Client has been disconnected
 
 ```xml
